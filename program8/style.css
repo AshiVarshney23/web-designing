@@ -1,0 +1,36 @@
+/* Background image for the entire page */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: white;
+}
+
+/* Header styling */
+.header {
+    text-align: center;
+    padding: 50px 0;
+    background-color: rgba(0, 0, 0, 0.5); /* semi-transparent overlay */
+}
+
+/* Section with its own background image */
+.section-box {
+    background-image: url('https://images.unsplash.com/photo-1498050108023-c5249f4df085');
+    background-size: cover;
+    background-position: center;
+    padding: 50px 20px;
+    margin: 20px;
+    border-radius: 10px;
+    color: black;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Footer styling */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.7);
+}

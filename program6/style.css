@@ -1,0 +1,68 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+}
+
+
+#main-heading {
+    font-family: 'Georgia', serif;
+    color: #003399;
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+
+.intro {
+    font-family: 'Verdana', sans-serif;
+    font-size: 18px;
+    color: #0055cc;
+    text-align: justify;
+}
+
+.section-title {
+    font-family: 'Tahoma', sans-serif;
+    color: #990000;
+    border-bottom: 2px solid #990000;
+    padding-bottom: 5px;
+    margin-top: 25px;
+}
+
+.content {
+    font-family: 'Courier New', monospace;
+    font-size: 16px;
+    color: #333333;
+    margin-bottom: 15px;
+}
+
+.features-list {
+    font-family: 'Verdana', sans-serif;
+    color: #006600;
+    margin-left: 20px;
+}
+
+.features-list li {
+    margin-bottom: 8px;
+}
+
+
+a.btn-link {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #003399;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+a.btn-link:hover {
+    background-color: #002080;
+    color: #ffdd00;
+}
+
